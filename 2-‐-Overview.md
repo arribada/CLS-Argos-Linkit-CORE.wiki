@@ -63,11 +63,6 @@ The image below showcases the bottom face of the Linkit CORE v3 board.
 * The four small squares at the edge of the board are used for the saltwater pins (1 input and 1 GND on one side, and 1 output and 1 GND on the other side).
 * U8 is the pressure sensor, but you can add a small PCB (available with Arribada) to enable an I2C output.
 
-   
-
-For trace debugging refer to above diagram for position of TX and GND pins on header J4.
-Please note that you can select the antenna output with SW2 antenna selection switch. Refer to the PCB silkscreen for the required positions of SWA and SWB to select either SMA, u.fl or Pad.
-
 ## Horizon
 
 # Software
