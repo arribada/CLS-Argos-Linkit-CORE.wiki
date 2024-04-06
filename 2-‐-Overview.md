@@ -69,6 +69,25 @@ The image below showcases the bottom face of the Linkit CORE v3 board.
 
 ## Linkit CORE
 
+### Start procedure
+<p align="center">
+   <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/1f4b5652-0072-4ea0-86b0-ac928612b5d4" alt="Image Description">
+
+</p>
+### State Machine 
+
+The following image show the state machine of the firmware :
+<p align="center">
+  <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/55933869-3a78-46ba-b4c9-ff82f5422b27" alt="Image Description" width="50%">
+</p>
+
+* BOOT State: transient state required to prepare the system, initialise all devices, format the file system, etc
+* CONFIGURATION State: state that is only ever activated by the reed switch
+* OPERATIONAL State: state that is entered when not configuring and post-boot if the configuration is present and correct
+* ERROR State: state that is entered on unrecoverable error
+
+Note that it shall always be possible to activate CONFIGURATION state once the system has booted.
+
 ## Pylinkit
 
 ## GenTracker
