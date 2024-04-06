@@ -22,11 +22,30 @@ Whilst a USB port is to be provisioned for on the hardware, the primary use-case
   <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/1c5c3705-ac69-42c6-93a8-c4ae5d6e2fbe" alt="Image Description" width="50%">
 </p>
 
+The image below showcases the top face of the Linkit CORE v3 board, highlighting its various constituent elements.
 
+<p align="center">
+  <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/281214ce-ccec-42f5-8f5f-e3c7586ecbd9" alt="Image Description" width="50%">
+</p>
 
-![image](https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/21a173fd-11ba-4a13-bac8-5137a7008b37)
-![image](https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/281214ce-ccec-42f5-8f5f-e3c7586ecbd9)
+* The REED switch element is dedicated to controlling the state of the device with the help of a magnet. The effect of the magnetic switch is visible on the STATUS LED.
+* The D4 LED is an RGB status LED indicating the state of the device.
+* The LED D8 is a charging status LED:
+   * Blue for wireless charging
+   * Green when device is fully charged
+* The LED D10 is another charging LED and turns RED when the device is charging.
+* SW1 is the only physical button dedicated to resetting the board.
+* SWA is the DIP switch for selecting the antenna output.
+   * SWA OFF / SWA ON => SMA output (J9)
+   * SWA ON / SWB OFF => u.FL output (J8)
+   * SWA ON / SWB ON => Pad (SP1)
+* The Flash memory (IS25P128) is a 128 Mbits flash memory used configured with LittleFS.
+* Coil + / Coil - is the output connector dedicated to the wireless charging coil.
+* AMT02 is the patch ceramic antenna dedicatedly connected to the ZOE-M8Q Ublox GNSS.
 
+<p align="center">
+  <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/21a173fd-11ba-4a13-bac8-5137a7008b37" alt="Image Description" width="50%">
+</p>
 For trace debugging refer to above diagram for position of TX and GND pins on header J4.
 Please note that you can select the antenna output with SW2 antenna selection switch. Refer to the PCB silkscreen for the required positions of SWA and SWB to select either SMA, u.fl or Pad.
 
