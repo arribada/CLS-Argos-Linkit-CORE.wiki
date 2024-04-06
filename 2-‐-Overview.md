@@ -43,9 +43,28 @@ The image below showcases the top face of the Linkit CORE v3 board, highlighting
 * Coil + / Coil - is the output connector dedicated to the wireless charging coil.
 * AMT02 is the patch ceramic antenna dedicatedly connected to the ZOE-M8Q Ublox GNSS.
 
+The image below showcases the bottom face of the Linkit CORE v3 board.
 <p align="center">
   <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/21a173fd-11ba-4a13-bac8-5137a7008b37" alt="Image Description" width="50%">
 </p>
+
+* J4 is the DEBUG trace connector:
+    * DBG provides trace output at (460800-8-N-1-NoFlow),
+    * GND pin serves for debugger connectivity,
+    * VRECT pin: Acts as the synchronous rectifier output and input from the wireless chipset (STWLC68) for the main LDO linear regulator.
+* J1 is the GNSS connector, useful for debugging or configuration with the uBlox application.
+* J10 is the PV solar input, where you connect the positive (+) and negative (-) terminals of the solar panel.
+* J7 is the battery connector (2.54mm header), with a warning about the absence of reverse polarity protection.
+* J5 is an external connector useful for adding other sensors or peripherals.
+   * Battery voltage output
+   * 3 External GPIO, which could also be configured as I2C,
+   * One UART output (RX/TX),
+   * Two ground pins.
+* The four small squares at the edge of the board are used for the saltwater pins (1 input and 1 GND on one side, and 1 output and 1 GND on the other side).
+* U8 is the pressure sensor, but you can add a small PCB (available with Arribada) to enable an I2C output.
+
+   
+
 For trace debugging refer to above diagram for position of TX and GND pins on header J4.
 Please note that you can select the antenna output with SW2 antenna selection switch. Refer to the PCB silkscreen for the required positions of SWA and SWB to select either SMA, u.fl or Pad.
 
