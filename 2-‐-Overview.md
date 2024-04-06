@@ -78,7 +78,7 @@ The image below showcases the bottom face of the Linkit CORE v3 board.
 
 The following image show the state machine of the firmware :
 <p align="center">
-  <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/55933869-3a78-46ba-b4c9-ff82f5422b27" alt="Image Description" width="50%">
+  <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/55933869-3a78-46ba-b4c9-ff82f5422b27" alt="Image Description">
 </p>
 
 * BOOT State: transient state required to prepare the system, initialise all devices, format the file system, etc
