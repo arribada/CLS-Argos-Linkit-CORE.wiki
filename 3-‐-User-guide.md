@@ -324,9 +324,6 @@ AOP data `pylinkit --device xx:xx:xx:xx:xx:xx --paspw <your prepass prediction J
 
 You can confirm if the AOP has been updated by checking the ARGOS_AOP_DATE parameter after performing a --parmr command.
 
-
-## Parameters
-
 # Calibrating
 
 # Data 
@@ -354,6 +351,16 @@ Thanks to the Argos web service, you gain access to a comprehensive map featurin
 # Application
 
 ## Underwater detection
+
+Underwater detection can be accomplished using either the saltwater switch (SWS) or a pressure sensor. Refer to the configuration setting `UNDERWATER_DETECTION_SOURCE`.
+
+In the case the pressure sensor is used, an additional parameter `UNDERWATER_DETECTION_THRESH` must be used to set the surfaced/submerged threshold level in units of Bar. The default threshold is 1.1 Bar.
+
+Note that when the submerged state is detected, any ongoing GNSS or Argos activity is deferred and will not be rescheduled until the unit surfaces once more.
+
+The following pressure sensor models are supported and can be fitted on U10 or via an external J7 connector:
+* MS5803-14BA
+* MS5837-30BA
 
 ## Dive mode
 
