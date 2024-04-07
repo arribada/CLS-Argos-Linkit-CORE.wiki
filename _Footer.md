@@ -1,1 +1,1 @@
-CLS / Arribada Initiative | For inquiries, post on the [Forum](https://forum.arribada.org/c/linkit-core/8) | Last updated: [Insert Current Date]
+CLS / Arribada Initiative | For inquiries, post on the [Forum](https://forum.arribada.org/c/linkit-core/8) | Last updated: [Date]
