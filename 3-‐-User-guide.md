@@ -357,9 +357,41 @@ Thanks to the Argos web service, you gain access to a comprehensive map featurin
 
 ## Dive mode
 
+In order to prevent spurious reed switch transitions when underwater it is possible to enable the dive mode feature. When enabled dive mode is
+enabled it shall operate as follows:
+* Dive mode begins in a dive mode idle state upon going operational i.e., normal reed switch behaviour.
+* If UW_DIVE_MODE_ENABLE is set then the dive mode service waits for the first UW detection event, otherwise it remains in its idle state and ignores any UW detection events.
+* Upon receiving its first UW detection the dive mode service start pending state is entered and a timer is initiated as defined by the UW_DIVE_MODE_START_TIME in seconds.
+* When the UW_DIVE_MODE_START_TIME period elapses the dive mode engaged state is entered.
+* When dive mode is in the engaged state, the reed switch input is disabled thus preventing any spurious activity on the reed switch from interfering with the system’s operation.
+* When the unit is returned to the charging dock this shall trigger an interrupt from the wireless charging chip
+* Upon detecting this interrupt dive mode shall enter a disengaged state.
+* When in the disengaged state, normal reed switch behaviour shall resume.
+
+Note that dive mode can not be reengaged once it is in the disengaged state until the system reenters operational state once more (i.e., either
+following a power off or following a configuration state).
+
+The system log shall include entries when dive mode enters any of the following states:
+
+* start pending (i.e., upon receiving the first UW detection event)
+* engaged (i.e., upon the start timer expiring)
+* disengaged (i.e., upon being docked with the wireless charger)
+
 ## GNSS Scheduling
 
-## Reed switch
+By default the GNSS is enabled and periodically scheduled.
+
+When the GNSS is enabled, it will always attempt a cold start fix shortly after entering the operational state and continue to attempt cold start
+fixes periodically until an initial acquisition is found.
+
+Periodic GNSS scheduling can be disabled by setting GNSS_DELTATIME_ACQ to 0. This, however, does not disable the cold start fix logic which
+can only be stopped if the GNSS is disabled.
+
+Independently, it is possible to configure the GNSS to trigger on an underwater detection surfaced event using the GNSS_TRIGGER_ON_SURFACED
+parameter. This can be useful in situations where, for example, no periodic scheduling is required and only the present location when surfaced is
+important.
+
+Additionally, it is possible to configure the GNSS to trigger an accelerometer movement event using the GNSS_TRIGGER_ON_AXL_WAKEUP.
 
 # Others
 
@@ -530,44 +562,6 @@ file is only used after the initial GNSS acquisition i.e., when the RTC has been
 
 This feature is provisional and under development but supports some basic features:
 `pylinkit --gui`
-
-## Dive mode
-
-In order to prevent spurious reed switch transitions when underwater it is possible to enable the dive mode feature. When enabled dive mode is
-enabled it shall operate as follows:
-* Dive mode begins in a dive mode idle state upon going operational i.e., normal reed switch behaviour.
-* If UW_DIVE_MODE_ENABLE is set then the dive mode service waits for the first UW detection event, otherwise it remains in its idle state and ignores any UW detection events.
-* Upon receiving its first UW detection the dive mode service start pending state is entered and a timer is initiated as defined by the UW_DIVE_MODE_START_TIME in seconds.
-* When the UW_DIVE_MODE_START_TIME period elapses the dive mode engaged state is entered.
-* When dive mode is in the engaged state, the reed switch input is disabled thus preventing any spurious activity on the reed switch from interfering with the system’s operation.
-* When the unit is returned to the charging dock this shall trigger an interrupt from the wireless charging chip
-* Upon detecting this interrupt dive mode shall enter a disengaged state.
-* When in the disengaged state, normal reed switch behaviour shall resume.
-
-Note that dive mode can not be reengaged once it is in the disengaged state until the system reenters operational state once more (i.e., either
-following a power off or following a configuration state).
-
-The system log shall include entries when dive mode enters any of the following states:
-
-* start pending (i.e., upon receiving the first UW detection event)
-* engaged (i.e., upon the start timer expiring)
-* disengaged (i.e., upon being docked with the wireless charger)
-
-## GNSS Scheduling
-
-By default the GNSS is enabled and periodically scheduled.
-
-When the GNSS is enabled, it will always attempt a cold start fix shortly after entering the operational state and continue to attempt cold start
-fixes periodically until an initial acquisition is found.
-
-Periodic GNSS scheduling can be disabled by setting GNSS_DELTATIME_ACQ to 0. This, however, does not disable the cold start fix logic which
-can only be stopped if the GNSS is disabled.
-
-Independently, it is possible to configure the GNSS to trigger on an underwater detection surfaced event using the GNSS_TRIGGER_ON_SURFACED
-parameter. This can be useful in situations where, for example, no periodic scheduling is required and only the present location when surfaced is
-important.
-
-Additionally, it is possible to configure the GNSS to trigger an accelerometer movement event using the GNSS_TRIGGER_ON_AXL_WAKEUP.
 
 ## Fault conditions
 
