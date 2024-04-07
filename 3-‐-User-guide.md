@@ -326,6 +326,44 @@ You can confirm if the AOP has been updated by checking the ARGOS_AOP_DATE param
 
 # Calibrating
 
+## Argos Calibration
+
+All Linkit boards purchased from CLS/Arribada have undergone Argos power calibration to ensure the accurate delivery of power across the 350mW, 500mW, and 750mW configurations. 
+
+The MCP47X6 DAC device manages the power supplied to the power amplifier used for Argos communication.
+
+A dedicated Python script is utilized to calibrate the board using either a VNA or spectrogram. If needed, you can inquire about the Python script on the Linkit Forum.
+
+<p align="center">
+   <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/f36a4f4c-6231-4cd4-aa14-96dde072720e" alt="Starting process" width="50%">
+</p>
+
+## Sensors calibration
+
+Run the command `pylinkit --device xx:xx:xx:xx:xx:xx --scalw {cdt,ph,rtd,mcp47x6} --command x [--value xxx]`
+
+The `command` and `value` options are device-specific as follows:
+
+| Device      | Command | Value | Comments                             |
+|-------------|---------|-------|--------------------------------------|
+| CDT         | 0       | N/A   | Reset existing calibration           |
+|             | 1       | Reference impedance in Ohms | Runs gain factor calibration |
+|             | 2       | CA coefficient value | Store CA value |
+|             | 3       | CB coefficient value | Store CB value |
+|             | 4       | CC coefficient value | Store CC value |
+|             | 5       | N/A   | Save calibration                     |
+| PH          | 0       | N/A   | Reset existing calibration           |
+|             | 1       | N/A   | Run pH 7 calibration                 |
+|             | 2       | N/A   | Run pH 1 calibration                 |
+|             | 3       | N/A   | Run pH 14 calibration                |
+| RTD         | 0       | N/A   | Reset existing calibration           |
+|             | 1       | N/A   | Run 0C calibration                   |
+| MCP47X6     | 0       | N/A   | Reset existing calibration           |
+| (DAC)       | 1       | N/A   | Save calibration to file             |
+|             | { 3, 5, 40, 50, 200, 350, 500, 750, 1000, 1500 } | 0 - 4095 | Set DAC value for specified power level in mW |
+
+:warning: if the device is not present then an error code 5 response will occur when attempting to perform any calibration command
+
 # Data 
 
 ## Dump log file
