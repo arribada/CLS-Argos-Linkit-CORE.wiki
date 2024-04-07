@@ -104,13 +104,13 @@ Satellite prepass prediction is a vital component of efficient data transmission
 
 There are two primary strategies for satellite data transmission:
 
-    1. Random Periodic Transmission: In this strategy, the device transmits data randomly without considering satellite passes. While simple, this approach may result in unnecessary transmissions, potentially leading to increased power consumption.
+1. Random Periodic Transmission: In this strategy, the device transmits data randomly without considering satellite passes. While simple, this approach may result in unnecessary transmissions, potentially leading to increased power consumption.
 
-    2. Transmission on Satellite Passes: By predicting satellite passes, the terminal can strategically schedule data transmissions during these periods. This approach significantly reduces power consumption and increases the likelihood of successful data reception. Two sub-strategies exist within this approach:
+2. Transmission on Satellite Passes: By predicting satellite passes, the terminal can strategically schedule data transmissions during these periods. This approach significantly reduces power consumption and increases the likelihood of successful data reception. Two sub-strategies exist within this approach:
 
-        a. Interactive Communication: This strategy enables terminals to receive acknowledgment of successful data reception from satellites equipped with downlink capabilities. To implement interactive communication, terminals compute satellite pass predictions based on orbital parameters and other input data.
+    a. Interactive Communication: This strategy enables terminals to receive acknowledgment of successful data reception from satellites equipped with downlink capabilities. To implement interactive communication, terminals compute satellite pass predictions based on orbital parameters and other input data.
 
-        b. Receive Downlink Messages: Terminals can periodically listen for downlink messages from satellites, enabling them to determine satellite availability and schedule transmissions accordingly.
+    b. Receive Downlink Messages: Terminals can periodically listen for downlink messages from satellites, enabling them to determine satellite availability and schedule transmissions accordingly.
 
 To compute satellite pass predictions, terminals require accurate input data, including their position, UTC date and time, and orbital parameters of the satellites. This information can be obtained from sources such as GNSS receivers, predefined downlink messages, or manual input. Once computed, the predictions provide valuable insights into upcoming satellite passes, allowing terminals to optimize their data transmission strategies for efficient communication with satellites. It's imperative for terminals to regularly update their input data and compute pass predictions to ensure accurate and reliable communication with satellites.
 
