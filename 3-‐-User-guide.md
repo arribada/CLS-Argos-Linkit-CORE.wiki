@@ -159,8 +159,6 @@ The underwater device is equipped with the wireless charger, below the charging 
 
 # Application
 
-## LED status
-
 ## Underwater detection
 
 ## Dive mode
@@ -171,7 +169,121 @@ The underwater device is equipped with the wireless charger, below the charging 
 
 # Others
 
-## Debugging
+## Debug trace
+
+Debug trace is available on the J4 debug header at 460800-8-N-1-NoFlow (refer to board layout diagram for location of DBG and GND pins).
+From a Linux terminal, you can run the following commands to see debug trace output:
+
+`sudo stty -F /dev/ttyUSB0 460800`
+
+`sudo cat /dev/ttyUSB0`
+
+Under Windows, we recommend using PuTTY.
+
+The application boot-up sequence will typically show the following trace output:
+
+> 01/01/1970 00:00:00 [TRACE] Timer...<br>
+> <info> app_timer: RTC: initialized.<br>
+> <info> app_timer: RTC: initialized.<br>
+> 01/01/1970 00:00:00 [TRACE] RGB LED...<br>
+> 01/01/1970 00:00:00 [TRACE] External LED...<br>
+> 01/01/1970 00:00:00 [TRACE] Reed switch...<br>
+> 01/01/1970 00:00:00 [TRACE] BLE...<br>
+> 01/01/1970 00:00:00 [TRACE] IS25 flash...<br>
+> 01/01/1970 00:00:00 [TRACE] PMU Reset Cause = Hard Reset<br>
+> 01/01/1970 00:00:00 [TRACE] STWLC68...<br>
+> 01/01/1970 00:00:00 [TRACE] Scheduler...<br>
+> 01/01/1970 00:00:00 [TRACE] Battery monitor...<br>
+> 01/01/1970 00:00:00 [TRACE] Enter ADC calibration...<br>
+> 01/01/1970 00:00:00 [TRACE] ADC calibration complete...<br>
+> 01/01/1970 00:00:00 [TRACE] Reed gesture...<br>
+> 01/01/1970 00:00:00 [TRACE] LFS filesystem...<br>
+> 01/01/1970 00:00:00 [TRACE] Mount LFS filesystem...<br>
+> 01/01/1970 00:00:00 [TRACE] LFS System Log...<br>
+> 01/01/1970 00:00:00 [TRACE] LFS (GPS) Sensor Log...<br>
+> 01/01/1970 00:00:00 [TRACE] ALS Sensor Log...<br>
+> 01/01/1970 00:00:00 [TRACE] PH Sensor Log...<br>
+> 01/01/1970 00:00:00 [TRACE] RTD Sensor Log...<br>
+> 01/01/1970 00:00:00 [TRACE] CDT Sensor Log...<br>
+> 01/01/1970 00:00:00 [TRACE] PRESSURE Sensor Log...<br>
+> 01/01/1970 00:00:00 [TRACE] AXL Sensor Log...<br>
+> 01/01/1970 00:00:00 [TRACE] Configuration store...<br>
+> 01/01/1970 00:00:00 [TRACE] RAM access...<br>
+> 01/01/1970 00:00:00 [TRACE] DTE handler...<br>
+> 01/01/1970 00:00:00 [TRACE] OTA updater...<br>
+> 01/01/1970 00:00:00 [TRACE] SWS...<br>
+> 01/01/1970 00:00:00 [TRACE] ServiceManager::add: service=SaltwaterDetector added id=0<br>
+> 01/01/1970 00:00:00 [TRACE] Artic R2...<br>
+> 01/01/1970 00:00:00 [TRACE] Checking for MCP4716...<br>
+> 01/01/1970 00:00:00 [WARN] Calibration:: file MCP47X6.CAL missing or corrupted<br>
+> 01/01/1970 00:00:00 [TRACE] MCP47X6::power_down: Shutdown DAC<br>
+> 01/01/1970 00:00:00 [TRACE] MCP4716 found<br>
+> 01/01/1970 00:00:00 [TRACE] ArticSat::detect_dsp_present<br>
+> 01/01/1970 00:00:00 [TRACE] ArticSat::ARTIC_STATE_CHANGE: stopped -> starting<br>
+> 01/01/1970 00:00:00 [TRACE] ArticSat::ARTIC_STATE_CHANGE: starting -> powering_on<br>
+> 01/01/1970 00:00:00 [TRACE] ArticSat::ARTIC_STATE_CHANGE: powering_on -> reset_assert<br>
+> 01/01/1970 00:00:01 [TRACE] ArticSat::ARTIC_STATE_CHANGE: reset_assert -> reset_deassert<br>
+> 01/01/1970 00:00:01 [TRACE] ArticSat::ARTIC_STATE_CHANGE: reset_deassert -> dsp_reset<br>
+> 01/01/1970 00:00:01 [TRACE] DSP_STATUS=55<br>
+> 01/01/1970 00:00:01 [TRACE] ArticSat::ARTIC_STATE_CHANGE: dsp_reset -> send_firmware_image<br>
+> 01/01/1970 00:00:01 [TRACE] ArticSat::ARTIC_STATE_CHANGE: idle -> stopped<br>
+> 01/01/1970 00:00:01 [TRACE] ServiceManager::add: service=ARGOSTX added id=1<br>
+> 01/01/1970 00:00:01 [TRACE] ServiceManager::add: service=ARGOSRX added id=2<br>
+> 01/01/1970 00:00:01 [TRACE] GPS M8Q ...<br>
+> 01/01/1970 00:00:01 [TRACE] ServiceManager::add: service=GNSS added id=3<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xx...<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xxLL::MS58xxLL(i2cbus=0, i2caddr=0x77, variant=MS5803_14BA)<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xxLL::read_coeffs: PROM size = 8 words<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xx: not detected on i2cbus=0 i2caddr=0x77<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xxLL::MS58xxLL(i2cbus=0, i2caddr=0x76, variant=MS5837_30BA)<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xxLL::read_coeffs: PROM size = 7 words<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xx: not detected on i2cbus=0 i2caddr=0x76<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xxLL::MS58xxLL(i2cbus=1, i2caddr=0x77,variant=MS5803_14BA)<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xxLL::read_coeffs: PROM size = 8 words<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xx: not detected on i2cbus=1 i2caddr=0x77<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xxLL::MS58xxLL(i2cbus=1, i2caddr=0x76, variant=MS5837_30BA)<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xxLL::read_coeffs: PROM size = 7 words<br>
+> 01/01/1970 00:00:01 [TRACE] MS58xx: not detected on i2cbus=1 i2caddr=0x76<br>
+> 01/01/1970 00:00:01 [TRACE] AD5933...<br>
+> 01/01/1970 00:00:01 [TRACE] AD5933LL::AD5933LL(0, 0x0d)<br>
+> 01/01/1970 00:00:01 [TRACE] AD5933LL::powerdown<br>
+> 01/01/1970 00:00:01 [TRACE] AD5933: not detected on i2cbus=0 i2caddr=0x0d<br>
+> 01/01/1970 00:00:01 [TRACE] AD5933LL::AD5933LL(1, 0x0d)<br>
+> 01/01/1970 00:00:01 [TRACE] AD5933LL::powerdown<br>
+> 01/01/1970 00:00:01 [TRACE] AD5933: not detected on i2cbus=1 i2caddr=0x0d<br>
+> 01/01/1970 00:00:01 [TRACE] LTR303...<br>
+> 01/01/1970 00:00:01 [TRACE] LTR303: not detected<br>
+> 01/01/1970 00:00:01 [TRACE] OEM PH...<br>
+> 01/01/1970 00:00:01 [TRACE] OEM PH: not detected<br>
+> 01/01/1970 00:00:01 [TRACE] OEM RTD...<br>
+> 01/01/1970 00:00:01 [TRACE] OEM RTD: not detected<br>
+> 01/01/1970 00:00:01 [TRACE] BMX160...<br>
+> 01/01/1970 00:00:01 [TRACE] BMX160LL::init<br>
+> 01/01/1970 00:00:01 [ERROR] BMX160 initialization failure<br>
+> 01/01/1970 00:00:01 [TRACE] BMX160: not detected<br>
+> 01/01/1970 00:00:01 [TRACE] Memory monitor...<br>
+> 01/01/1970 00:00:01 [TRACE] ServiceManager::add: service=MEMORY added id=4<br>
+> 01/01/1970 00:00:01 [TRACE] Entering main SM...<br>
+> 01/01/1970 00:00:01 [INFO] entry: BootState<br>
+> 01/01/1970 00:00:01 [TRACE] LEDOff: entry<br>
+> 01/01/1970 00:00:01 [TRACE] LEDBoot: entry<br>
+> 01/01/1970 00:00:01 [TRACE] ConfigurationStoreLFS::deserialize_config<br>
+> 01/01/1970 00:00:01 [TRACE] ConfigurationStoreLFS::deserialize_prepass<br>
+> 01/01/1970 00:00:01 [INFO] Firmware Version: v3.3.16-0-g576e6a34<br>
+> 01/01/1970 00:00:01 [INFO] Logger Console has 0 entries<br>
+> 01/01/1970 00:00:01 [INFO] Logger system.log has 809 entries<br>
+> 01/01/1970 00:00:01 [INFO] Logger sensor.log has 5 entries<br>
+> 01/01/1970 00:00:01 [INFO] Logger ALS has 0 entries<br>
+> 01/01/1970 00:00:01 [INFO] Logger PH has 0 entries<br>
+> 01/01/1970 00:00:02 [INFO] Logger RTD has 0 entries<br>
+> 01/01/1970 00:00:02 [INFO] Logger CDT has 0 entries<br>
+> 01/01/1970 00:00:02 [INFO] Logger PRESSURE has 0 entries<br>
+> 01/01/1970 00:00:02 [INFO] Logger AXL has 0 entries<br>
+> 01/01/1970 00:00:02 [INFO] configuration_store: is_valid=1<br>
+> 01/01/1970 00:00:02 [INFO] reset cause: Hard Reset<br>
+> 01/01/1970 00:00:04 [TRACE] GenTracker::kick_watchdog: calling PMU::kick_watchdog<br>
+> 01/01/1970 00:00:04 [INFO] exit: BootState<br>
+
 
 ## Erasing
 
