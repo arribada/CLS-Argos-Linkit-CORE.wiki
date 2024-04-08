@@ -79,18 +79,17 @@ The Linkit Core serves as the raw PCB utilized in both the SurfaceBox and UnderW
   <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/0869f1e2-4fbe-46d4-b53f-1896a797be17" alt="Image Description" width="50%">
 </p>
 
-
-
+## Smartphone APP
 Download the GenTracker App to Configure your Linkit + Visualize your data: 
-PlayStore (Android) : https://play.google.com/store/apps/details?id=com.trackgen 
-App Store (iOS) : https://apps.apple.com/gm/app/gentracker/id1566127975
+### PlayStore (Android) : https://play.google.com/store/apps/details?id=com.trackgen 
+### App Store (iOS) : https://apps.apple.com/gm/app/gentracker/id1566127975
 
 # What is Argos ?
 <p align="center">
   <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/96b50ff3-69fc-498c-8d21-a12f7d56ba44" alt="Image Description" width="50%">
 </p>
 
-Argos is a satellite-based tracking system developed by CNES (Centre National d'Études Spatiales), managed and operated by CLS (Collecte Localisation Satellites), a subsidiary of CNES, in collaboration with Kineis. This global tracking system is designed to monitor the movement and behavior of objects, animals, and environmental phenomena across the planet.
+Argos is a satellite-based tracking system developed by CNES (Centre National d'Études Spatiales), managed and operated by CLS (Collecte Localisation Satellites) until 2019 and then Kinéis (startup created by CLS to launch the next constellation of satellites)  . This global tracking system is designed to monitor the movement and behavior of objects, animals, and environmental phenomena across the planet.
 
 **Key Features:**
 * Global Coverage: Argos provides comprehensive tracking capabilities worldwide, facilitating monitoring in remote and inaccessible areas, including polar regions and open oceans.
@@ -101,7 +100,7 @@ Argos is a satellite-based tracking system developed by CNES (Centre National d'
 
 In summary, Argos is a versatile and reliable satellite tracking system crucial for understanding and protecting our planet's ecosystems and wildlife. Its advanced capabilities, including global coverage, low power consumption, and compact device size, make it a valuable tool for researchers, conservationists, and resource managers worldwide.
 
-Argos operates within specific frequency bands, including 399.9-400.02 MHz and 401-403 MHz for uplink communication, while the downlink frequency is around 466 MHz. It utilizes VLDA4 Long for "doppler" messages and HDA4 (High Data Rate Argos 4) for high-speed data transmission, employing similar modulation and encoding techniques with different timing parameters. With a data rate ranging from 200 to 400 bps, Argos can handle an average data volume of 200 bytes per hour, totaling up to 9600 bytes per day. The system offers a power range of 100mW to 1W and ensures low latency of less than 15 minutes. Supported by 20 ground stations, Argos ensures the protection of transmitted data. Users can access data transmitted via Argos through the ArgosWeb platform, which provides a user-friendly interface for accessing tracking data and additional information. This platform not only displays the tracked objects on a map but also integrates other valuable satellite data, enhancing the user experience and enabling comprehensive monitoring and analysis of tracked phenomena.
+Argos operates within specific frequency bands, including 399.9-400.02 MHz and 401-403 MHz for uplink communication, while the downlink frequency is around 466 MHz. It utilizes VLDA4 at only 100Mw for "doppler" 3byte messages or LDA2 for 24Bytes around 500mW, the new intermediate 250mW LDK (19bytes) modulation will be available on Kinéis constellation. The system offers a power range of 100mW to 1W and will ensures low latency of less than 15 minutes with Kinéis. Supported by 20 ground stations, Argos ensures the protection of transmitted data. Users can access data transmitted via Argos through API or the ArgosWeb platform, which provides a user-friendly interface for accessing tracking data and additional information. This platform not only displays the tracked objects on a map but also integrates other valuable satellite data, enhancing the user experience and enabling comprehensive monitoring and analysis of tracked phenomena.
 
 <p align="center">
   <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/28e4af28-9080-418a-9854-7dd2240b2760" alt="Image Description" width="50%">
