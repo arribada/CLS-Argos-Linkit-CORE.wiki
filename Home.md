@@ -103,7 +103,7 @@ In summary, Argos is a versatile and reliable satellite tracking system crucial 
 Argos operates within specific frequency bands, including 399.9-400.02 MHz and 401-403 MHz for uplink communication, while the downlink frequency is around 466 MHz. It utilizes VLDA4 at only 100Mw for "doppler" 3byte messages or LDA2 for 24Bytes around 500mW, the new intermediate 250mW LDK (19bytes) modulation will be available on Kinéis constellation. The system offers a power range of 100mW to 1W and will ensures low latency of less than 15 minutes with Kinéis. Supported by 20 ground stations, Argos ensures the protection of transmitted data. Users can access data transmitted via Argos through API or the ArgosWeb platform, which provides a user-friendly interface for accessing tracking data and additional information. This platform not only displays the tracked objects on a map but also integrates other valuable satellite data, enhancing the user experience and enabling comprehensive monitoring and analysis of tracked phenomena.
 
 <p align="center">
-  <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/28e4af28-9080-418a-9854-7dd2240b2760" alt="Image Description" width="50%">
+  <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/71f018af-747e-4462-a91f-1190b55f6638" alt="Image Description" width="50%">
 </p>
 
 # Who we are ?
