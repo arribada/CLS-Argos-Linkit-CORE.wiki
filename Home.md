@@ -81,7 +81,9 @@ The Linkit Core serves as the raw PCB utilized in both the SurfaceBox and UnderW
 
 
 
-Download the GenTracker App to Configure your Linkit + Visualize your data:
+Download the GenTracker App to Configure your Linkit + Visualize your data: 
+PlayStore (Android) : https://play.google.com/store/apps/details?id=com.trackgen 
+App Store (iOS) : https://apps.apple.com/gm/app/gentracker/id1566127975
 
 # What is Argos ?
 <p align="center">
