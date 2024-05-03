@@ -42,7 +42,11 @@ The bootloader and application firmware is now successfully programmed.
 
 ## Update
 
-1. Power the device then press and hold both SW1 (RESET) and SW2 (BOOT) simultaneously
+### On Horizon board
+1. Power the device then press and hold both SW1 (RESET) and SW2 (BOOT) simultaneously 
+then continue to step 2 for LinkIt board
+### On LinkIt 
+1. Power the device then press and hold SW1 (RESET) and connect DBG pin and GND pin simultaneously 
 2. Release SW1 (RESET)
 3. Confirm the STATUS LED turns green and the following USB device is visible
 
