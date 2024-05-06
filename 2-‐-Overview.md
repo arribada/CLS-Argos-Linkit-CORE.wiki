@@ -142,5 +142,7 @@ Pylinkit, a Python script, serves as a versatile tool for configuring devices an
 Gentracker is a mobile application designed to provide users with seamless control and monitoring capabilities for their devices. Functioning akin to Pylinkit but tailored for smartphones, Gentracker facilitates device configuration and data retrieval via a user-friendly interface accessible on mobile devices. Its primary purpose is to empower users to efficiently manage device parameters, update firmware, configure GNSS settings, and execute prepass operations, among other tasks, all from the convenience of their smartphones. Additionally, Gentracker enhances user experience by offering features such as access to a map interface for location-based tracking, personalized profiles for customized device settings, and alert notifications to keep users informed of critical events or anomalies. With its intuitive design and comprehensive functionality, Gentracker serves as an indispensable tool for users seeking convenient and efficient device management on the go.
 
 
+[➡️ User guide](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3-%E2%80%90-User-guide)
+
 
 
