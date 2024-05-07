@@ -1,4 +1,4 @@
-# This page is under development :construction:
+# This page is under development 🚧 
 
 
 # Change bootloader
@@ -20,11 +20,13 @@ The bootloader and application firmware is now successfully programmed.
 
 # Compiling and Testing
 there is two way 
-using docker :
-using Jenkins : 
+using docker 🐳  :
+using Jenkins : : 
 
 # Deploying
 go to [Firmware Update](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3-%E2%80%90-User-guide#update) but instead of using `LinkIt_XXXX_dfu-vX.Y.Z.zip` use `LinkIt_XXXX_dfu-your_version.zip`
+
+You can also perform this by OTA in this case go to [OTA update](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3-%E2%80%90-User-guide#ota-update) but instead of using `LinkIt_horizon_board-vX.Y.Z.img` use `LinkIt_horizon_board-your_version.img` 
 
 # Adding sensors
 
