@@ -18,10 +18,16 @@ The following steps need only be carried out once for each board.
 
 The bootloader and application firmware is now successfully programmed.
 
+# General tips: How to make your own firmware ? 
+ 
+
 # Compiling and Testing
 there is two way 
-using docker 🐳  :
-using Jenkins : : 
+1.using docker 🐳  
+
+### using Jenkins : 
+start a jenkins server own your machine 
+
 
 # Deploying
 go to [Firmware Update](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3-%E2%80%90-User-guide#update) but instead of using `LinkIt_XXXX_dfu-vX.Y.Z.zip` use `LinkIt_XXXX_dfu-your_version.zip`
