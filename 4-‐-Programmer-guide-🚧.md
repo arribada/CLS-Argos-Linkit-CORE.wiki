@@ -1,7 +1,7 @@
 # This page is under development 🚧 
 
 
-# Change bootloader
+# Update firmware with J-Link probe
 
 The following steps need only be carried out once for each board.
 
