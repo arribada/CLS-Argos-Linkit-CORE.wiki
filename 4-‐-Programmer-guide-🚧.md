@@ -3,7 +3,7 @@
 
 # Update firmware with J-Link probe
 
-The following steps need only be carried out once for each board.
+The following steps need only be carried out once for each board. You will need to install the [nRF Command Line Tools](https://www.nordicsemi.com/Products/Development-tools/nRF-Command-Line-Tools/Download) on your computer. 
 
 1. Apply power by either attaching USB cable from J2 to your PC or powering with a 4.2V battery directly using J1.
 2. Insert J-Link tag-connect header into the J3 using the three locating holes in the PCB and firmly push down
