@@ -42,7 +42,14 @@ You can also perform this by OTA in this case go to [OTA update](https://github.
 
 # Adding sensors
 ### I2C Bus on LinkIt 
-![image](https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/92560888/71693445-8fe3-4421-9de9-d9da56231c90)
+There are 2 I2C bus on the LinkIt. 
+![i2C_linkit trace](https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/92560888/694a9943-f301-4b35-b46a-3700636c8c2d)
+![i2C_zoom_linkit](https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/92560888/58a3d7d6-042f-4002-8fb2-249ac8fa036c)
+
+
+
+
+
 
 
 
