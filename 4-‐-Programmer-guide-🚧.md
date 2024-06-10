@@ -41,5 +41,9 @@ go to [Firmware Update](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3
 You can also perform this by OTA in this case go to [OTA update](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3-%E2%80%90-User-guide#ota-update) but instead of using `LinkIt_horizon_board-vX.Y.Z.img` use `LinkIt_horizon_board-your_version.img` 
 
 # Adding sensors
+### I2C Bus on LinkIt 
+![image](https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/92560888/71693445-8fe3-4421-9de9-d9da56231c90)
+
+
 
 # Adding boards
