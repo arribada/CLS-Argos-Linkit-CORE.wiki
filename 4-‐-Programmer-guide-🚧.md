@@ -41,6 +41,16 @@ go to [Firmware Update](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3
 You can also perform this by OTA in this case go to [OTA update](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3-%E2%80%90-User-guide#ota-update) but instead of using `LinkIt_horizon_board-vX.Y.Z.img` use `LinkIt_horizon_board-your_version.img` 
 
 # Adding sensors
+all sensor code are located in `ports\nrf52840\core\hardware\`
+### Adding sensors check list
+- [ ] add sensor source files 
+- [ ] add sensor service file
+- [ ] define bsp value 
+- [ ] change main.cpp
+- [ ] 
+- [ ] 
+
+
 ### I2C Bus on LinkIt 
 There are 2 I2C bus on the LinkIt. 
 ![i2C_linkit trace](https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/92560888/694a9943-f301-4b35-b46a-3700636c8c2d)
