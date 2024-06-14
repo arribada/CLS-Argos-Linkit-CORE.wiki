@@ -77,6 +77,17 @@ The firmware image files since v0.17 are approx. 400KB and the process can take 
 Note that once the firmware file has been received, it is necessary to perform a device reset for the firmware update to take effect. Refer to Reset
 the hardware section.
 
+# Argos ID
+
+To use the Argos communication feature of the board, you need to contact CLS and request an ID. Additionally, you must create an account. We no longer ship boards with pre-configured IDs as per guidance from CLS.
+
+Please follow these steps:
+
+    1. Visit [CLS Argos Login](https://argos-system.cls.fr/argos-cwi2/login.html) and register by clicking "Become a User" to create an account where you can order IDs.
+    2. If you already have an account from previous testing, log in, click on the account button, and then select "SUA / Request IDs."
+
+For any assistance or further information, please contact CLS directly
+
 # Starting
 
 <p align="center">
