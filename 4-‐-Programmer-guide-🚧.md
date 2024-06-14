@@ -53,6 +53,9 @@ all sensor code are located in `ports\nrf52840\core\hardware\`
 
 ### I2C Bus on LinkIt 
 There are 2 I2C bus on the LinkIt. One call "external I2C bus" : SDA = EXT1_GPIO1, SCL = EXT1_GPIO2; 
+
+Warning: You have to connect C22 capacitor (C42 on Horizon) if you need VCC power on this connector. 
+
 ![i2C_linkit trace](https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/92560888/694a9943-f301-4b35-b46a-3700636c8c2d)
 ![i2C_zoom_linkit](https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/92560888/58a3d7d6-042f-4002-8fb2-249ac8fa036c)
 
