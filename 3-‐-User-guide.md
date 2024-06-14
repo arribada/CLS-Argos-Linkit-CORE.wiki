@@ -140,6 +140,21 @@ The underwater device is equipped with the wireless charger, below the charging 
 
 :information_source: Note: The charger chip (BQ24230) utilizes dynamic power-path management (DPPM), enabling the system to power up while simultaneously and independently charging the battery. However, if the USB power source is inadequate or if the device is drawing significant power, the charging process may not receive sufficient power, resulting in slow or insufficient charging.
 
+**Charging with USB:**
+
+1. Plug the battery needing a recharge into the Linkit board.
+2. Plug the board connector end of the battery cable into the Linkit board with the black wire in the “ BAT-” and the red wire into “BAT+” as in the picture below.
+
+There is no + or - polarity marked on the battery cable. You need to remember that the red wire -> “BAT+” and the black wire -> “BAT-”. Connecting the wires incorrectly will invert the polarity and could potentially damage the board.
+
+3. Plug the micro-USB cable into the Linkit micro-USB port (if charging with USB); plug the other end of the USB cable into a wall charger.
+
+You see the charging status (CHARGED LED turns solid GREEN to indicate the battery is fully charged) and the charging LED (CHARGING LED turns solid RED indicating that the battery is charging).
+
+<p align="center">
+   <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/f132dec7-7230-4758-a1aa-13c50f2a0807" alt="Charging process" width="50%">
+</p>
+
 
 # Configuring
 
