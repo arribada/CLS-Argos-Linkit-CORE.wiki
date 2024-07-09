@@ -42,6 +42,10 @@ You can also perform this by OTA in this case go to [OTA update](https://github.
 
 # Adding sensors
 all sensor code are located in `ports\nrf52840\core\hardware\`
+## Sensors already add 
+- ADS1015 - 12 bit ADC I2C - https://cdn-shop.adafruit.com/datasheets/ads1015.pdf
+- PT 1000 + EZO RTD
+- ...
 ### Adding sensors check list
 - [ ] add sensor source files 
 - [ ] add sensor service file
