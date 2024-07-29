@@ -9,7 +9,7 @@ The following steps need only be carried out once for each board. You will need 
 2. Insert J-Link tag-connect header into the J3 using the three locating holes in the PCB and firmly push down
 3. Run the following commands to flash the combined bootloader & soft device image
 
-`nrfjprog -f nrf52 --eraseall ` :warning: This will erase the calibration of the board !!! and you will need to do [Argos calibration](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3-%E2%80%90-User-guide#argos-calibration)
+`nrfjprog -f nrf52 --eraseall ` :warning: This will erase the calibration of the board !!! and you will need to do [Argos calibration](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3-%E2%80%90-User-guide#argos-calibration) 
 
 `nrfjprog -f nrf52 --program LinkIt_XXXXXXX_merged-vX.Y.Z.hex --sectoranduicrerase  `
 
@@ -45,7 +45,7 @@ all sensor code are located in `ports\nrf52840\core\hardware\`
 ## Sensors already add 
 - ADS1015 - 12 bit ADC I2C - https://cdn-shop.adafruit.com/datasheets/ads1015.pdf 
 - PT 1000 + EZO RTD - temperature sensor - https://atlas-scientific.com/kits/sma-temperature-kit/
-- oem Ph - PH sensor - xxx
+- oem Ph - PH sensor - https://atlas-scientific.com/embedded-solutions/ph-oem-circuit/ (good link ?) 
 - BMX160 - accelerometer - https://www.mouser.fr/datasheet/2/783/BST_BMX160_DS000-1509610.pdf (old release) 
 - BMA400 - accelerometer - https://www.mouser.com/datasheet/2/783/BST_BMA400_DS000-1509606.pdf
 - LTR-303 - light sensor - https://www.mouser.com/datasheet/2/239/Lite-On_LTR-303ALS-01_DS_ver%201.1-1175269.pdf
