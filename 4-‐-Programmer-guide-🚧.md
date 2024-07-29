@@ -46,8 +46,9 @@ all sensor code are located in `ports\nrf52840\core\hardware\`
 - ADS1015 - 12 bit ADC I2C - https://cdn-shop.adafruit.com/datasheets/ads1015.pdf 
 - PT 1000 + EZO RTD - temperature sensor - https://atlas-scientific.com/kits/sma-temperature-kit/
 - oem Ph - PH sensor - xxx
-- BMX160 - pressure sensor - xxx (old release) 
-- BMA400 - pressure sensor - xxx 
+- BMX160 - accelerometer - https://www.mouser.fr/datasheet/2/783/BST_BMX160_DS000-1509610.pdf (old release) 
+- BMA400 - accelerometer - https://www.mouser.com/datasheet/2/783/BST_BMA400_DS000-1509606.pdf
+- LTR-303 - light sensor - https://www.mouser.com/datasheet/2/239/Lite-On_LTR-303ALS-01_DS_ver%201.1-1175269.pdf
 - ... 
 ### Adding sensors check list
 - [ ] add sensor source files 
