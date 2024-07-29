@@ -22,8 +22,8 @@ The bootloader and application firmware is now successfully programmed.
  
 
 # Compiling and Testing
-there is two way 
-1. using docker 🐳  
+There is two way : 
+### using docker 🐳  
 
 ### using Jenkins : 
 1. Fork the arribada/CLS-Argos-Linkit-CORE github 
@@ -31,7 +31,7 @@ there is two way
 - now you should be able to generate build. 
 3. Open your favorite IDE and add/change your want to do 
 4. Push the change on your git hub. 
-5. clic on "Build Now" 
+5. clic on "Build Now" on your jenkins server 
 - If you have pass at least all the stage from "Declarative: Checkout SCM" to "Compile Firmware" you should be able to download firmware and bootloader files. if you want to have a good apprehension of the stability of your firmware version you want to have also stages "Compile Unit Tests" and "Run Unit Tests"  
 
 
