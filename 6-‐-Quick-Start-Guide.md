@@ -32,12 +32,12 @@ To scan for the device run the following command from command prompt `pylinkit -
 
 If you don't see the device, try moving it nearer and confirming that your Bluetooth dongle is working by running `pylinkit --scan --debug`. The --debug argument will also show you other Bluetooth devices, such as your phone, and is useful if you want to confirm that your computer is scanning normally.
 
-To connect to the device, use the UUID of the device from the scan as below. As the UUID in the screenshot above is D0:B3:95:32:48:63 you would enter the following to connect to the device and then request to download a config file, log etc:
+To connect to the device, use the UUID of the device from the scan as below. As the UUID in the screenshot above is D0:B3:95:32:48:63 you would enter the following to connect to the device and then request to download a config file, log etc by providing arguments in the command line:
 `pylinkit --device D0:B3:95:32:48:63`
 
 ![image](https://github.com/user-attachments/assets/b51a42c5-1223-45d2-a360-962eeb46b8a0)
 
-To download the default configuration file use the following command, replacing the UUID with your own device's UUID. The `--parmr` argument means "Parameter Read".
+To download the default configuration file for example, use the following command, replacing the UUID with your own device's UUID. The `--parmr` argument means "Parameter Read".
 
 `pylinkit --device D0:B3:95:32:48:63 --parmr get_config.txt`
 
