@@ -43,7 +43,7 @@ To download the default configuration file for example, use the following comman
 
 For a full list of possible commands run: `pylinkit --help`
 
-To edit the config file you just downloaded simply open it in a text editor (Notepad++ etc) and change the variables according to the [guide](https://github.com/arribada/CLS-Argos-Linkit-CORE).
+To edit the config file you just downloaded simply open it in a text editor (Notepad++ etc) and change the variables according to the [guide](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/3-%E2%80%90-User-guide).
 
 ![image](https://github.com/user-attachments/assets/887937e1-c251-4f7b-9491-ad02bd889b17)
 
