@@ -57,13 +57,13 @@ Note - to start the device after making any changes hold the magnet until you se
 
 ## Step 4) Testing GNSS / GPS
 
-The default GNSS acquisition time is 10 minuites between fixes after the device first achieves a fix from a cold start. We can see that the default time period in the configuration file is 530 seconds (GNSS_COLD_ACQ_TIMEOUT) meaning the device will try to aquire a fix for 530 seconds when booting for the first time (i.e. a cold start). The cyan LED indicates that the device is trying to acquire a fix, and we can also see that if is unsuccessful after trying for 530 seconds then it will try again 60 seconds later (GNSS_COLD_START_RETRY_PERIOD = 60).
+The default GNSS acquisition time is 10 minutes between fixes after the device first achieves a fix from a cold start. We can see that the default time period in the configuration file is 530 seconds (GNSS_COLD_ACQ_TIMEOUT) meaning the device will try to aquire a fix for 530 seconds when booting for the first time (i.e. a cold start). The cyan LED indicates that the device is trying to acquire a fix, and we can also see that if it is unsuccessful after trying for 530 seconds, it will try again 60 seconds later (GNSS_COLD_START_RETRY_PERIOD = 60).
 
 ![image](https://github.com/user-attachments/assets/ea004371-a6c6-42b5-bc97-d40fb56bc011)
 
-Test the device yourself by starting it (holding the magnet until you see a solid white LED following by a flashing LED indicating that the device has started) and then remove the magnet and wait until you see a flashing cyan LED. Place the device outside to aquire a fix. You will see the LED turn green when a fix has been acquired and it will then wait for 10 minutes until it logs another fix (GNSS_DELTATIME_ACQ = 10).
+Test the device yourself by starting it (holding the magnet until you see a solid white LED followed by a flashing LED indicating that the device has started) and then remove the magnet and wait until you see a flashing cyan LED. Place the device outside to acquire a fix. You will see the LED turn green when a fix has been acquired and it will then wait for 10 minutes until it logs another fix (GNSS_DELTATIME_ACQ = 10).
 
-Note - if you are in a poor GPS location (i.e. surrounded by building, trees etc) when running this test, you can disable the GNSS accuracy filters that force the device to continue to try to acquire a fix to a higher degree of accuracy (GNSS_HACCFILT_ENABLE = 1 and GNSS_HDOPFILT_ENABLE = 1). Change these to 0 and the first fix will be logged without any accuracy filtering.
+Note - if you are in a poor GPS location (i.e. surrounded by buildings, trees etc) when running this test, you can disable the GNSS accuracy filters that force the device to continue to try to acquire a fix to a higher degree of accuracy (GNSS_HACCFILT_ENABLE = 1 and GNSS_HDOPFILT_ENABLE = 1). Change these to 0 and the first fix will be logged without any accuracy filtering.
 
 ## Step 4) Downloading GPS logs
 
@@ -81,7 +81,9 @@ To start to transmit data via the integrated Argos transmitter it's necessary to
 
 ![image](https://github.com/user-attachments/assets/b41b775b-f29b-497f-b366-9f353b0e9d09)
 
-Change ARGOS_MODE to `LEGACY` and save the file. By default your device will now transmit and send a message with the last GPS location it acquired every 60 seconds. You will see a purple LED light up for a few seconds when the device is transmitting. Make the configuration changes as noted above, save your configuration file and then push it to your device using `pylinkit --device D0:B3:95:32:48:63 --parmw get_config.txt`. To start the device, hold the magnet until you see the green LED and then remove it. The latest configuration file will be read and processed.
+After entering your own HEDID and DECID, change ARGOS_MODE to `LEGACY` and save the file. By default your device will now transmit and send a message with the last GPS location it acquired every 60 seconds. You will see a purple LED light up for a few seconds when the device is transmitting. Make the configuration changes as noted above, save your configuration file and then push it to your device using `pylinkit --device D0:B3:95:32:48:63 --parmw get_config.txt`. To start the device, hold the magnet until you see the green LED and then remove it. The latest configuration file will be read and processed. 
+
+Note - it is recommended to leave the device outside with a clear line of sight to the sky and to confirm when Argos satellites are passing above by using the Argos CLS dashboard's pass predication interface.
 
 
 
