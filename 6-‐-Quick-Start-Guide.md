@@ -53,6 +53,37 @@ Once ready to push the config file back to the device, save it, and run the foll
 
 The dark blue LED will become solid and the config file will be written. Once written the dark blue LED will continue to flash again. Note - if at any time it takes several minutes between commands the device may timeout and go to sleep. If it does, simply wake it again by holding the magnet until the white LED starts to flash and then remove the magnet, replace it again and hold it until you see the dark blue LED show. Once you see the dark blue LED remove the magnet to re-activate the Bluetooth advertising mode.
 
+Note - to start the device after making any changes hold the magnet until you see the green LED and then remove it. The green LED will flash indicating that the device is starting.
+
+## Step 4) Testing GNSS / GPS
+
+The default GNSS acquisition time is 10 minuites between fixes after the device first achieves a fix from a cold start. We can see that the default time period in the configuration file is 530 seconds (GNSS_COLD_ACQ_TIMEOUT) meaning the device will try to aquire a fix for 530 seconds when booting for the first time (i.e. a cold start). The cyan LED indicates that the device is trying to acquire a fix, and we can also see that if is unsuccessful after trying for 530 seconds then it will try again 60 seconds later (GNSS_COLD_START_RETRY_PERIOD = 60).
+
+![image](https://github.com/user-attachments/assets/ea004371-a6c6-42b5-bc97-d40fb56bc011)
+
+Test the device yourself by starting it (holding the magnet until you see a solid white LED following by a flashing LED indicating that the device has started) and then remove the magnet and wait until you see a flashing cyan LED. Place the device outside to aquire a fix. You will see the LED turn green when a fix has been acquired and it will then wait for 10 minutes until it logs another fix (GNSS_DELTATIME_ACQ = 10).
+
+Note - if you are in a poor GPS location (i.e. surrounded by building, trees etc) when running this test, you can disable the GNSS accuracy filters that force the device to continue to try to acquire a fix to a higher degree of accuracy (GNSS_HACCFILT_ENABLE = 1 and GNSS_HDOPFILT_ENABLE = 1). Change these to 0 and the first fix will be logged without any accuracy filtering.
+
+## Step 4) Downloading GPS logs
+
+To download logs, run the device with the default configuration file for 1 hour to collect a series of GPS fixes (every 10 mins by default) and then connect to the device and download the GNSS log using the following command:
+
+`pylinkit --device D0:B3:95:32:48:63 --dump_sensor GNSS_logs.csv --dumpd_type gnss`
+
+A CSV file of the GNSS log will be downloaded.
+
+To download just the system log, change the `--dumpd_type` to system
+
+## Step 5) Activating the Argos transmitter
+
+To start to transmit data via the integrated Argos transmitter it's necessary to populate the ARGOS_DECID configuration field and ARGOS_HEXID field with your own Argos ID supplied by CLS. 
+
+![image](https://github.com/user-attachments/assets/b41b775b-f29b-497f-b366-9f353b0e9d09)
+
+Change ARGOS_MODE to `LEGACY` and save the file. By default your device will now transmit and send a message with the last GPS location it acquired every 60 seconds. You will see a purple LED light up for a few seconds when the device is transmitting. Make the configuration changes as noted above, save your configuration file and then push it to your device using `pylinkit --device D0:B3:95:32:48:63 --parmw get_config.txt`. To start the device, hold the magnet until you see the green LED and then remove it. The latest configuration file will be read and processed.
+
+
 
 
 
