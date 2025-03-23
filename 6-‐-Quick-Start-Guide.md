@@ -37,11 +37,21 @@ To connect to the device, use the UUID of the device from the scan as below. As 
 
 ![image](https://github.com/user-attachments/assets/b51a42c5-1223-45d2-a360-962eeb46b8a0)
 
-To download the default configuration file use the following command, replacing the UUID with your own device's UUID:
+To download the default configuration file use the following command, replacing the UUID with your own device's UUID. The `--parmr` argument means "Parameter Read".
 
 `pylinkit --device D0:B3:95:32:48:63 --parmr get_config.txt`
 
 For a full list of possible commands run: `pylinkit --help`
+
+To edit the config file you just downloaded simply open it in a text editor (Notepad++ etc) and change the variables according to the guide. 
+
+![image](https://github.com/user-attachments/assets/887937e1-c251-4f7b-9491-ad02bd889b17)
+
+Once ready to push the config file back to the device, save it, and run the following command to re-connect and push the configuration file across:
+
+`pylinkit --device D0:B3:95:32:48:63 --parmw get_config.txt`
+
+The dark blue LED will become solid and the config file will be written. Once written the dark blue LED will continue to flash again. Note - if at any time it takes several minutes between commands the device may timeout and go to sleep. If it does, simply wake it again by holding the magnet until the white LED starts to flash and then remove the magnet, replace it again and hold it until you see the dark blue LED show. Once you see the dark blue LED remove the magnet to re-activate the Bluetooth advertising mode.
 
 
 
