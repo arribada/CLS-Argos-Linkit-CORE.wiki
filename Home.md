@@ -1,9 +1,11 @@
-# What is CLS-Argos-Linkit-CORE repository?
+# What is the CLS-Argos-Linkit-CORE repository?
 
 The CLS-Argos-Linkit-CORE repository serves as the firmware repository for the Linkit Core device, which is compatible with the GenTracker phone app and working with the Pylinkit python tool. It houses the necessary firmware files and updates for the Linkit Core device, enabling users to customize and optimize their tracking solutions. Additionally, it provides essential resources and documentation for developers and users looking to leverage the capabilities of the Linkit Core device within their projects and applications.
 
 * [pylinkit repository](https://github.com/arribada/CLS-Argos-Linkit-pylinkit)
 * [GenTracker application](https://play.google.com/store/apps/details?id=com.trackgen&hl=en&gl=US&pli=1)
+
+If this is your first time using either a CLS Linkit CORE device or an Arribada Horizon device running Linkit CORE firmware, feel free to review the [Quick Start Guide](https://github.com/arribada/CLS-Argos-Linkit-CORE/wiki/6-%E2%80%90-Quick-Start-Guide) or explore the Wiki in detail.
 
 <p align="center">
   <img src="https://github.com/arribada/CLS-Argos-Linkit-CORE/assets/130528823/2474f25a-eb20-489e-ad4c-a56ff63c7329" alt="Image Description" width="50%">
